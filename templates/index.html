@@ -40,8 +40,18 @@
 
     {% if password %}
         <h2>Generated Password:</h2>
-        <p class="password_output">{{ password }}</p>
+        <p id="copy-btn" class="password_output">{{ password }}</p>
+        <button onclick="copyPassword()" class="copy_button">Copy Password</button>
     {% endif %}
+
+    <script>
+        function copyPassword() {
+            const password = document.getElementById("copy-btn").innerText;
+            navigator.clipboard.writeText(password);
+            document.getElementById("copy-btn").innerText = "Copied!";
+              
+        }
+    </script>
 
 </body>
 </html>
