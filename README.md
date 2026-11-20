@@ -3,7 +3,27 @@
 <h2>Live Demo </h2>
 <h5>https://amnatif-password-generator-website.onrender.com/</h5>
 <h2>Features </h2>
+<ul>
+  <li>Secure Password Generation</li>
+  <li>Custom Password Length Validation</li>
+  <li>Optional Digits Inclusion</li>
+  <li>Optional Special Characters Inclusion</li>
+  <li>Password Copy Button</li>
+  <li>Responsive Design & User-Friendly Interface</li>
+  <li>Deployment Ready</li>
+</ul>
+<h2>Technologies Used</h2>
+<ul>
+  <li>Python</li>
+  <li>JavaScript</li>
+  <li>HTML</li>
+  <li>CSS</li>
+  <li>Jinja</li>
+  <li>Gunicorn</li>
+</ul>
+
+
 
 <h2>Author </h2>
 <h4>Name: Amna Atif</h4>
-<h4>GitHub:  </h4>
+<h4>GitHub: <a href="https://github.com/Amnatif">@Amnatif</a> </h4>
