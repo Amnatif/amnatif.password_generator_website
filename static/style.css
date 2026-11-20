@@ -25,6 +25,8 @@ input[type="number"] {
     background-color: white;
 }
 
+
+/* start button styles */
 .start_button{
 
     display: inline-block;
@@ -43,7 +45,7 @@ input[type="number"] {
     box-shadow: none;
 }
 
-
+/* generate button styles */
 .generate_button{
 
     display: inline-block;
@@ -61,7 +63,7 @@ input[type="number"] {
     background-color: #420000;
 }
 
-
+/* home button styles */
 .home_button {
 
     display: inline-block;
@@ -85,4 +87,22 @@ input[type="number"] {
     font-weight: bold;
     color: #F9C8C8;
     margin-top: 20px;
+}
+
+/* copy button styles */
+.copy_button{
+
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #6e1313;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.copy_button:hover {
+
+    background-color: #420000;
 }
