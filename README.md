@@ -11,6 +11,7 @@
   <li>Password Copy Button</li>
   <li>Responsive Design & User-Friendly Interface</li>
   <li>Deployment Ready</li>
+  <li>Error Handling</li>
 </ul>
 <h2>Technologies Used</h2>
 <ul>
