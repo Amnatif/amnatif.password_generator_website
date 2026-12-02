@@ -19,6 +19,7 @@
   <li>JavaScript</li>
   <li>HTML</li>
   <li>CSS</li>
+  <li>Flask</li>
   <li>Jinja</li>
   <li>Gunicorn</li>
 </ul>
